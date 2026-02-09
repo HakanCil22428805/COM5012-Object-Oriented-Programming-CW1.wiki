@@ -2,7 +2,7 @@
 ## Requirements Specification
 ### Functional Requirements
 View book
-
+Search for book by title
 ### 1. View Book Catalogue
 
 The system should allow users to view a list of all books in the library.
