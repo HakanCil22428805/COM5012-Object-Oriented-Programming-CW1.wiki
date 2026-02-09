@@ -3,9 +3,9 @@
 ### Functional Requirements
 1. View book
 
-2. Search for book by title
+2. Search book by title
 
-3. Search for book by author
+3. Search book by author
 
 4. Borrow book
 
