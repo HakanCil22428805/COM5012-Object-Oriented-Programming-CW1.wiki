@@ -9,7 +9,7 @@
 
 4. Borrow book
 
-5. Book availability
+5. Check book availability
 
 6. Check borrow limit
 
@@ -27,7 +27,7 @@
 
 * Search book by author
 
-* Book availability
+* Check book availability
 
 ### Member
 
@@ -44,7 +44,7 @@
 * Manage book records
 
 ### Low-level descriptions
-### 1. View Book Catalogue
+### 1. View Book
 
 The system should allow users to view a list of all books in the library.
 
