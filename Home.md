@@ -145,7 +145,7 @@ A librarian can add new books to the library system.
 
 * Updated library collection
 
-### Remove books from the library
+### 8. Remove books from the library
 
 A librarian can remove an existing book from the library system.
 
