@@ -17,7 +17,7 @@ The system should allow users to view a list of all books in the library.
 
 * Current status (Available, Borrowed, Reserved)
 
-2. Search for a book
+### 2. Search for a book
 
 The system should allow users to search for a book by title or author.
 
@@ -29,7 +29,7 @@ The system should allow users to search for a book by title or author.
 
 * Matching book(s) with status information
 
-3. Borrow a book
+### 3. Borrow a book
 
 A member should be able to borrow a book if it is available and they have not exceeded the borrowing limit.
 
@@ -43,7 +43,7 @@ A member should be able to borrow a book if it is available and they have not ex
 
 * If unsuccessful, an error message is displayed
 
-4. Return a book
+### 4. Return a book
 
 A member should be able to return a previously borrowed book.
 
@@ -53,7 +53,7 @@ A member should be able to return a previously borrowed book.
 
 * The book is removed from the member's borrowed list
 
-5. Reserve a book
+### 5. Reserve a book
 
 A member should be able to reserve a book that is currently borrowed.
 
@@ -69,7 +69,7 @@ A member should be able to reserve a book that is currently borrowed.
 
 * Reservation is linked to the requesting member
 
-6. Manage book records
+### 6. Manage book records
 
 A librarian should be able to add and remove books from the system.
 
@@ -79,7 +79,7 @@ A librarian should be able to add and remove books from the system.
 
 * Removed books are no longer visible in the catalogue
 
-7. Role-based behaviour
+### 7. Role-based behaviour
 
 The system should differentiate behaviour based on user roles (Member or Librarian)
 
@@ -90,7 +90,7 @@ The system should differentiate behaviour based on user roles (Member or Librari
 * Only librarians can manage book records
 
 ### Non-functional Requirements
-1. Object-Oriented design
+### 1. Object-Oriented design
 
 The system should be implemented using an object-oriented paradigm, demonstrating:
 
@@ -100,11 +100,11 @@ The system should be implemented using an object-oriented paradigm, demonstratin
 
 * Polymorphism
 
-2. Performance
+### 2. Performance
 
 All operations such as searching, borrowing, and returning books should be completed within 1 second under normal usage
 
-3. Usability
+### 3. Usability
 
 The system should provide:
 
@@ -112,7 +112,7 @@ The system should provide:
 
 * Meaningful error messages for invalid actions
 
-4. Maintainability
+### 4. Maintainability
 
 The system should be:
 
@@ -120,7 +120,7 @@ The system should be:
 
 * Easy to extend (e.g., adding an Administrator role in the future)
 
-5. Reliability
+### 5. Reliability
 
 The system should prevent:
 
