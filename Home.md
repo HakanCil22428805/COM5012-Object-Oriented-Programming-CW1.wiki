@@ -14,6 +14,12 @@ Book availability
 Exceeding borrow limit
 
 Return book
+
+Reserve book
+
+Manage book records
+
+Role-based behaviour
 ### 1. View Book Catalogue
 
 The system should allow users to view a list of all books in the library.
