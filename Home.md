@@ -1,7 +1,7 @@
 # Smart Library Management System (SLMS)
 ## Requirements Specification
 ### Functional Requirements
-1. View Book Catalogue
+### 1. View Book Catalogue
 
 The system should allow users to view a list of all books in the library.
 
