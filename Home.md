@@ -19,6 +19,10 @@
 
 9. Manage book records
 
+10. Add books to the library
+
+11. Remove books from the library
+
 ### All users
 
 * View book
@@ -42,6 +46,10 @@
 ### Librarian
 
 * Manage book records
+
+* Add books to the library
+
+* Remove books from the library
 
 ### Low-level descriptions
 ### 1. View Book
