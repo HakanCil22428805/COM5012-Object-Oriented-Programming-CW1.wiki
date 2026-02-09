@@ -144,6 +144,22 @@ A librarian can add new books to the library system.
 * The book has been successfully added.
 
 * Updated library collection
+
+### Remove books from the library
+
+A librarian can remove an existing book from the library system.
+
+**Inputs**
+
+* Book title
+
+* Author name
+
+**Outputs**
+
+* Successful removal of book
+
+* Updated library collection
 ### Non-functional Requirements
 ### 1. Object-Oriented design
 
