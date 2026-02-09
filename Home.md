@@ -20,6 +20,8 @@
 9. Manage book records
 
 10. Role-based behaviour
+
+### Low-level descriptions
 ### 1. View Book Catalogue
 
 The system should allow users to view a list of all books in the library.
