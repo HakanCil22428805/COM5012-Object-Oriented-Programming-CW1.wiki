@@ -1,25 +1,25 @@
 # Smart Library Management System (SLMS)
 ## Requirements Specification
 ### Functional Requirements
-View book
+* View book
 
-Search for book by title
+* Search for book by title
 
-Search for book by author
+* Search for book by author
 
-Borrow book
+* Borrow book
 
-Book availability
+* Book availability
 
-Exceeding borrow limit
+* Exceeding borrow limit
 
-Return book
+* Return book
 
-Reserve book
+* Reserve book
 
-Manage book records
+* Manage book records
 
-Role-based behaviour
+* Role-based behaviour
 ### 1. View Book Catalogue
 
 The system should allow users to view a list of all books in the library.
