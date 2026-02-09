@@ -16,6 +16,7 @@ The system should allow users to view a list of all books in the library.
 * Author
 
 * Current status (Available, Borrowed, Reserved)
+\n
 
 2. Search for a book
 
