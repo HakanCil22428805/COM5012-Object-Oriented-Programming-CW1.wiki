@@ -21,6 +21,32 @@
 
 10. Role-based behaviour
 
+### All users
+
+View book
+
+Search book by title
+
+Search book by author
+
+Book availability
+
+Role-based behaviour
+
+### Member
+
+Borrow book
+
+Check borrow limit
+
+Return book
+
+Reserve book
+
+### Librarian
+
+Manage book records
+
 ### Low-level descriptions
 ### 1. View Book Catalogue
 
