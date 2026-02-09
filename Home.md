@@ -130,6 +130,20 @@ A librarian should be able to add and remove books from the system.
 
 * Removed books are no longer visible in the catalogue
 
+### 7. Add books to the library
+A librarian can add new books to the library system.
+
+**Inputs**
+
+* Book title
+
+* Author name
+
+**Outputs**
+
+* The book has been successfully added.
+
+* Updated library collection
 ### Non-functional Requirements
 ### 1. Object-Oriented design
 
