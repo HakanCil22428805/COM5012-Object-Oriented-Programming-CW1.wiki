@@ -11,7 +11,7 @@
 
 5. Book availability
 
-6. Exceeding borrow limit
+6. Check borrow limit
 
 7. Return book
 
