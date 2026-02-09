@@ -6,6 +6,14 @@ View book
 Search for book by title
 
 Search for book by author
+
+Borrow book
+
+Book availability
+
+Exceeding borrow limit
+
+Return book
 ### 1. View Book Catalogue
 
 The system should allow users to view a list of all books in the library.
