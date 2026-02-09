@@ -35,17 +35,17 @@
 
 ### Member
 
-Borrow book
+* Borrow book
 
-Check borrow limit
+* Check borrow limit
 
-Return book
+* Return book
 
-Reserve book
+* Reserve book
 
 ### Librarian
 
-Manage book records
+* Manage book records
 
 ### Low-level descriptions
 ### 1. View Book Catalogue
