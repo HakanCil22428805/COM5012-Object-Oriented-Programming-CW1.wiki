@@ -19,8 +19,6 @@
 
 9. Manage book records
 
-10. Role-based behaviour
-
 ### All users
 
 * View book
@@ -125,16 +123,6 @@ A librarian should be able to add and remove books from the system.
 * Newly added books are marked as available
 
 * Removed books are no longer visible in the catalogue
-
-### 7. Role-based behaviour
-
-The system should differentiate behaviour based on user roles (Member or Librarian)
-
-**Examples:**
-
-* Only members can borrow or reserve books
-
-* Only librarians can manage book records
 
 ### Non-functional Requirements
 ### 1. Object-Oriented design
