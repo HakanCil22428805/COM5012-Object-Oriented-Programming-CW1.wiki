@@ -23,15 +23,15 @@
 
 ### All users
 
-View book
+* View book
 
-Search book by title
+* Search book by title
 
-Search book by author
+* Search book by author
 
-Book availability
+* Book availability
 
-Role-based behaviour
+* Role-based behaviour
 
 ### Member
 
