@@ -29,8 +29,6 @@
 
 * Book availability
 
-* Role-based behaviour
-
 ### Member
 
 * Borrow book
