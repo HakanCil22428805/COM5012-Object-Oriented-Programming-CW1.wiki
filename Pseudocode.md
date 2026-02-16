@@ -1,4 +1,5 @@
 # Pseudocode
+## View Book
 FUNCTION ViewBooks
 
 FOR each book in library collection
