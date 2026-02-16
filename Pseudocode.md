@@ -10,7 +10,7 @@ END FOR
 
 END FUNCTION
 ***
-## Search for a book
+## Search book by title/author
 FUNCTION SearchBook(keyword)
 
 FOR each book in library collection
