@@ -85,9 +85,9 @@ END FUNCTION
 ## Return book
 FUNCTION returnBook(member, book)
 
-&nbsp;&nbsp;&nbsp;&nbsp;REMOVE book from member borrowed list
-
 &nbsp;&nbsp;&nbsp;&nbsp;SET book status to Available
+
+&nbsp;&nbsp;&nbsp;&nbsp;REMOVE book from member borrowed list
 
 &nbsp;&nbsp;&nbsp;&nbsp;PRINT "Book returned successfully"
 
@@ -129,8 +129,6 @@ FUNCTION addBook(librarian, title, author)
 &nbsp;&nbsp;&nbsp;&nbsp;CREATE new Book
 
 &nbsp;&nbsp;&nbsp;&nbsp;ADD book to library collection
-
-&nbsp;&nbsp;&nbsp;&nbsp;SET status to Available
 
 &nbsp;&nbsp;&nbsp;&nbsp;PRINT "Book added successfully"
 
