@@ -23,6 +23,16 @@
 
 11. Remove books from the library
 
+12. View borrowed books
+
+13. Add member
+
+14. Add librarian
+
+15. Edit user name
+
+16. Delete user
+
 ### All users
 
 * View book
@@ -43,6 +53,8 @@
 
 * Reserve book
 
+* View borrowed books
+
 ### Librarian
 
 * Manage book records
@@ -51,14 +63,20 @@
 
 * Remove books from the library
 
+### Admin
+
+* Add member
+
+* Add librarian
+
+* Edit user name
+
+* Delete user
+
 ### Low-level descriptions
 ### 1. View Book
 
 The system should allow users to view a list of all books in the library.
-
-**Inputs:**
-
-* None
 
 **Outputs:**
 
@@ -66,7 +84,15 @@ The system should allow users to view a list of all books in the library.
 
 * Author
 
-* Current status (Available, Borrowed, Reserved)
+* Borrow status
+
+* Reservation status
+
+**Access Control:**
+
+* Members shall not see the identity of the person who borrowed the book or reserved the book.
+
+* Librarians shall see full details including the names of the people who borrowed the book and reserved the book.
 
 ### 2. Search for a book
 
@@ -88,6 +114,8 @@ A member should be able to borrow a book if it is available and they have not ex
 
 * A member may borrow a maximum of 5 books
 
+* A book must not already be borrowed
+
 **System behaviour:**
 
 * If successful, the book status changes to borrowed
@@ -96,13 +124,21 @@ A member should be able to borrow a book if it is available and they have not ex
 
 ### 4. Return a book
 
-A member should be able to return a previously borrowed book.
+A member should be able to return a previously borrowed book only if they are the one who borrowed it.
 
 **System behaviour:**
 
 * Book status is updated to available
 
 * The book is removed from the member's borrowed list
+
+* If the book has an active reservation, it is automatically assigned to the reserved member.
+
+**Restrictions:**
+
+* A member cannot return a book they did not borrow.
+
+* A book that is not borrowed cannot be returned.
 
 ### 5. Reserve a book
 
@@ -111,6 +147,10 @@ A member should be able to reserve a book that is currently borrowed.
 **Constraints:**
 
 * A book may only have 1 active reservation
+
+* A member cannot reserve a book they have already borrowed
+
+* A member cannot reserve an available book
 
 * Reservations expire after 3 days (simulated)
 
@@ -160,6 +200,70 @@ A librarian can remove an existing book from the library system.
 * Successful removal of book
 
 * Updated library collection
+
+### 9. View borrowed books
+
+A member shall be able to view a list of books they have currently borrowed.
+
+**Outputs:**
+
+* Book Title
+
+* Author
+
+### 10. User management
+
+An administrator shall be able to:
+
+* Add Members
+
+* Add Librarians
+
+* Delete Members and Librarians
+
+* Edit Member and Librarian names
+
+* View all users
+
+**Constraints:**
+
+* User names must be unique
+
+* Duplicate user names are not allowed
+
+* A user cannot be renamed to an existing user name
+
+* The Admin account cannot be deleted
+
+### Access Control Rules
+
+* Members cannot see who borrowed or reserved a book
+
+* Librarians can see the names of the people who borrowed and reserved a book
+
+* Only Members can borrow, return, and reserve books
+
+* Only Librarians can manage book records
+
+* Only Admin can manage users
+
+### System Validation Rules
+
+The system shall prevent:
+
+* Borrowing unavailable books
+
+* Exceeding borrow limit
+
+* Returning books not borrowed by the user
+
+* Reserving a book already reserved
+
+* Reserving a book already borrowed by the same member
+
+* Creating duplicate user names
+
+* Invalid input in menus
 ### Non-functional Requirements
 ### 1. Object-Oriented design
 
@@ -182,6 +286,8 @@ The system should provide:
 * Clear console output
 
 * Meaningful error messages for invalid actions
+
+* Proper role-based menu separation
 
 ### 4. Maintainability
 
