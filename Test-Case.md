@@ -19,4 +19,4 @@
 | 17 | View borrowed books when none | Member has not borrowed books | View Borrowed Books | Message: No borrowed books |
 | 18 | Librarian adds book | Librarian adds new book | Title + Author | Book added successfully |
 | 19 | Librarian removes book | Librarian removes existing book | Book title | Book removed successfully |
-| 20 | Remove non-existing book | Librarian tries to remove book not in system | Title | Messgae: Book not found |
+| 20 | Remove non-existing book | Librarian tries to remove book not in system | Title | Message: Book not found |
