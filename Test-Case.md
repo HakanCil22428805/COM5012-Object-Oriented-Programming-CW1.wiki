@@ -20,3 +20,18 @@
 | 18 | Librarian adds book | Librarian adds new book | Title + Author | Book added successfully |
 | 19 | Librarian removes book | Librarian removes existing book | Book title | Book removed successfully |
 | 20 | Remove non-existing book | Librarian tries to remove book not in system | Title | Message: Book not found |
+| 21 | Admin adds member | Admin creates new member account | Member name | Member added successfully |
+| 22 | Admin adds librarian | Admin creates new librarian account | Librarian name | Librarian added successfully |
+| 23 | Prevent duplicate member name | Admin adds member with existing name | Same name | Message: User already exists |
+| 24 | Prevent duplicate librarian name | Admin adds librarian with existing name | same name | Message: User already exists |
+| 25 | Admin edits member name | Admin updates member name | Old name -> New name | Name updated successfully |
+| 26 | Admin edits librarian name | Admin updates librarian name | Old name -> New name | Name updated successfully |
+| 27 | Admin deletes member | Admin deletes member account | Member name | Member removed successfully |
+| 28 | Admin deletes librarian | Admin deletes librarian account | Librarian name | Librarian removed successfully |
+| 29 | Delete non-existing user | Admin tries to delete user not in system | Name | Message: User not found |
+| 30 | Login with valid user | User logs in with existing account | Username | Access to role menu |
+| 31 | Login with invalid user | User logs in with non-existing username | Username | Message: User not found |
+| 32 | Member cannot see the name of the person who borrowed the book | Member views books | View books | Show status but not the name of the person who borrowed the book |
+| 33 | Librarian can see the name of the person who borrowed the book | Librarian views books | View Books | The name of the person who borrowed the book is displayed |
+| 34 | Invalid menu input | User enters non-numeric | Letter input | Message: Invalid input |
+| 35 | Exit system | User selects exit option | Menu option 0 | System shuts down |
