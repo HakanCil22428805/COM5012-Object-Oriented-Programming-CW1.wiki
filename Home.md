@@ -306,3 +306,5 @@ The system should prevent:
 * Exceeding the borrowing limit
 
 * Invalid state transitions for books
+
+## Class Diagram
