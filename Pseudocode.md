@@ -197,3 +197,25 @@ CREATE LibrarySystem
 &nbsp;&nbsp;&nbsp;&nbsp;END WHILE
 
 END PROGRAM
+
+## System Startup
+````
+START SYSTEM
+
+CREATE LibrarySystem
+
+LOOP until user selects Exit
+
+    DISPLAY main menu
+        1. Login
+        2. Exit
+
+    INPUT choice
+
+    IF choice = 1 THEN
+        PROMPT user for username
+        FIND user in LibrarySystem
+
+        IF user exists THEN
+            IF role = Member
+````
