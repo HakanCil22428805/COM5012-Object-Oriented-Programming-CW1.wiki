@@ -308,3 +308,4 @@ The system should prevent:
 * Invalid state transitions for books
 
 ## Class Diagram
+![Class Diagram](https://github.com/HakanCil22428805/COM5012-Object-Oriented-Programming-CW1/blob/main/Diagram.png)
