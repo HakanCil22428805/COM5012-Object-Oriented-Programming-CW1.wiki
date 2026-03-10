@@ -219,4 +219,22 @@ LOOP until user selects Exit
         IF user exists THEN
             IF role = Member
                 CALL MemberMenu()
+            ELSE IF role = Librarian
+                CALL LibrarianMenu()
+            ELSE IF role = Admin
+                CALL AdminMenu()
+        ELSE
+            DISPLAY "User not found"
+        ENDIF
+
+    ELSE IF choice = 2
+        DISPLAY "System shutting down"
+        EXIT LOOP
+    ELSE
+        DISPLAY "Invalid input"
+    ENDIF
+
+END LOOP
+
+END SYSTEM
 ````
