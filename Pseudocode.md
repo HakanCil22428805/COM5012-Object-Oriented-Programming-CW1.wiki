@@ -218,4 +218,5 @@ LOOP until user selects Exit
 
         IF user exists THEN
             IF role = Member
+                CALL MemberMenu()
 ````
