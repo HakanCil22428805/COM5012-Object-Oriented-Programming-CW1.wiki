@@ -476,3 +476,23 @@ DISPLAY "Librarian added"
 
 END FUNCTION
 ````
+
+## Delete User
+````
+FUNCTION DeleteUser()
+
+INPUT user name
+
+FIND user
+
+IF user not found
+    DISPLAY "User not found"
+    RETURN
+ENDIF
+
+REMOVE user from system
+
+DISPLAY "User deleted"
+
+END FUNCTION
+````
