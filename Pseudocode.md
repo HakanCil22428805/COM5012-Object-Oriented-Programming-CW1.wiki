@@ -436,3 +436,23 @@ DISPLAY "Book removed successfully"
 
 END FUNCTION
 ````
+
+## Add Member
+````
+FUNCTION AddMember()
+
+INPUT user name
+
+IF user name already exists
+    DISPLAY "User with this name already exists"
+    RETURN
+ENDIF
+
+CREATE new member
+
+ADD to user list
+
+DISPLAY "Member added"
+
+END FUNCTION
+````
