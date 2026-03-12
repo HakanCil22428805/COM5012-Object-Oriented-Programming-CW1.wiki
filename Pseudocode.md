@@ -456,3 +456,23 @@ DISPLAY "Member added"
 
 END FUNCTION
 ````
+
+## Add Librarian
+````
+FUNCTION AddLibrarian()
+
+INPUT user name
+
+IF user name already exists
+    DISPLAY "User with this name already exists"
+    RETURN
+ENDIF
+
+CREATE new Librarian
+
+ADD to user list
+
+DISPLAY "Librarian added"
+
+END FUNCTION
+````
