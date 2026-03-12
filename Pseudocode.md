@@ -416,3 +416,23 @@ DISPLAY "Book added successfully"
 
 END FUNCTION
 ````
+
+## Remove Book (Librarian)
+````
+FUNCTION RemoveBook()
+
+INPUT title
+
+FIND book
+
+IF book not found
+    DISPLAY "Book not found"
+    RETURN
+ENDIF
+
+REMOVE book from library
+
+DISPLAY "Book removed successfully"
+
+END FUNCTION
+````
