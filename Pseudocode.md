@@ -238,3 +238,46 @@ END LOOP
 
 END SYSTEM
 ````
+
+## View Books
+````
+FUNCTION ViewBooks()
+
+IF library has no books
+    DISPLAY "No books available"
+    RETURN
+ENDIF
+
+FOR each book in library
+
+    DISPLAY book title
+    DISPLAY author
+    DISPLAY status
+
+    IF user role = Librarian
+        DISPLAY borrower name (if borrowed)
+        DISPLAY reserver name (if reserved)
+    ENDIF
+
+END FOR
+
+END FUNCTION
+````
+
+## Search Book
+````
+FUNCTION SearchBookByTitle()
+
+INPUT title
+
+FOR each book in library
+    IF book title matches input
+        DISPLAY book details
+        RETURN
+    ENDIF
+END FOR
+
+DISPLAY "Book not found"
+
+END FUNCTION
+````
