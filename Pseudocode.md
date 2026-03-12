@@ -281,3 +281,47 @@ DISPLAY "Book not found"
 
 END FUNCTION
 ````
+FUNCTION BorrowBook(Member)
+
+INPUT book title
+
+FIND book
+
+IF book not found
+    DISPLAY "Book not found"
+    RETURN
+ENDIF
+
+IF member already borrowed this book
+    DISPLAY "You already borrowed this book"
+    RETURN
+ENDIF
+
+IF member borrow count >= 5
+    DISPLAY "Borrow limit reached"
+    RETURN
+ENDIF
+
+IF book status = Available
+
+    SET book status = Borrowed
+    SET borrower = member
+    ADD book to member borrowed list
+
+    DISPLAY "Book borrowed successfully"
+
+ELSE IF book status = Reserved AND reserver = member
+
+    SET status = Borrowed
+    SET borrower = member
+    REMOVE reservation
+    ADD book to member borrowed list
+
+    DISPLAY "Reserved book borrowed"
+
+ELSE
+    DISPLAY "Book not available"
+ENDIF
+
+END FUNCTION
+````
