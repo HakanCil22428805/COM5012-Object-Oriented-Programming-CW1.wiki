@@ -496,3 +496,29 @@ DISPLAY "User deleted"
 
 END FUNCTION
 ````
+
+## Edit User name
+````
+FUNCTION EditUser()
+
+INPUT old user name
+INPUT new user name
+
+FIND user
+
+IF user not found
+    DISPLAY "User not found"
+    RETURN
+ENDIF
+
+IF new user name already exists
+    DISPLAY "User name already taken"
+    RETURN
+ENDIF
+
+UPDATE user name
+
+DISPLAY "User name updated"
+
+END FUNCTION
+````
