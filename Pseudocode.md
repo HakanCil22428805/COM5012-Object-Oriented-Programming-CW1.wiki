@@ -362,3 +362,39 @@ DISPLAY "Book returned"
 
 END FUNCTION
 ````
+
+## Reserve Book
+````
+FUNCTION ReserveBook(member)
+
+INPUT book title
+
+FIND book
+
+IF book not found
+    DISPLAY "Book not found"
+    RETURN
+ENDIF
+
+IF book borrower = member
+    DISPLAY "Cannot reserve your own borrowed book"
+    RETURN
+ENDIF
+
+IF book status = Available
+    DISPLAY "Book is available. Borrow instead"
+    RETURN
+ENDIF
+
+IF book already reserved
+    DISPLAY "Book already reserved"
+    RETURN
+ENDIF
+
+SET book reservation = member
+SET status = Reserved
+
+DISPLAY "Book reserved successfully"
+
+END FUNCTION
+````
