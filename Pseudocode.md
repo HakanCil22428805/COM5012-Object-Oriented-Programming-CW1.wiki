@@ -281,6 +281,9 @@ DISPLAY "Book not found"
 
 END FUNCTION
 ````
+
+## Borrow Book
+````
 FUNCTION BorrowBook(Member)
 
 INPUT book title
@@ -322,6 +325,40 @@ ELSE IF book status = Reserved AND reserver = member
 ELSE
     DISPLAY "Book not available"
 ENDIF
+
+END FUNCTION
+````
+
+## Return Book
+````
+FUNCTION ReturnBook(member)
+
+INPUT book title
+
+FIND book
+
+IF book not found
+    DISPLAY "Book not found"
+    RETURN
+ENDIF
+
+REMOVE book from member borrowed list
+
+IF book has reservation
+
+    SET borrower = reserver
+    ADD book to reserver borrowed list
+    CLEAR reservation
+
+    DISPLAY "Book automatically borrowed by reserver"
+
+ELSE
+    SET book status = Available
+    CLEAR borrower
+
+ENDIF
+
+DISPLAY "Book returned"
 
 END FUNCTION
 ````
