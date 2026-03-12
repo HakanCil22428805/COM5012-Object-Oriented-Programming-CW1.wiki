@@ -398,3 +398,21 @@ DISPLAY "Book reserved successfully"
 
 END FUNCTION
 ````
+
+## Add Book (Librarian)
+````
+FUNCTION AddBook()
+
+INPUT title
+INPUT author
+
+CREATE new book
+
+SET status = Available
+
+Add book to library collection
+
+DISPLAY "Book added successfully"
+
+END FUNCTION
+````
