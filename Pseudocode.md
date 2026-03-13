@@ -1,4 +1,5 @@
 # Pseudocode
+Pseudocode was used during the design stage to outline the program logic before implementing it in C++
 ## System Startup
 ````
 START SYSTEM
@@ -323,3 +324,4 @@ DISPLAY "User name updated"
 
 END FUNCTION
 ````
+Using pseudocode helped ensure that the program logic was clear and correct before writing the final code
