@@ -1,4 +1,22 @@
 # Smart Library Management System (SLMS)
+## Introduction
+The Smart Library Management System (SLMS) is an application developed in C++ that simulates the core operations of a real library. The system allows different user roles to interact with the library catalogue and manage books according to their permissions.
+
+The system was designed using Object-Oriented Programming (OOP) principles, including encapsulation, inheritance, and polymorphism, to create a modular and maintainable structure. The application also demonstrates dynamic memory allocation, role-based access control, and structured software development practices.
+
+The project follows a structured development process including:
+* Requirements specification
+* Class diagram design
+* Pseudocode modelling
+* Implementation using C++
+* Testing using structured test cases
+
+The final system supports 3 user roles:
+* Member - Can search, borrow, return, reserve books, and view borrowed books.
+* Librarian - Can manage book records and view detailed book information.
+* Admin - Can manage system users including member and librarians.
+
+This structured approach ensures that the system is reliable, easy to maintain, and expandable for future improvements.
 ## Requirements Specification
 ### Functional Requirements
 1. View book
