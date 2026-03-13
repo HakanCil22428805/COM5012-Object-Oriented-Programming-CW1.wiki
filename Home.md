@@ -19,6 +19,8 @@ The final system supports 3 user roles:
 This structured approach ensures that the system is reliable, easy to maintain, and expandable for future improvements.
 ## Requirements Specification
 ### Functional Requirements
+Functional requirements describe what the system must do. These were identified during the planning stage and guided the implementation of the system.
+### Core Library Functions
 1. View book
 
 2. Search book by title
@@ -40,7 +42,7 @@ This structured approach ensures that the system is reliable, easy to maintain, 
 10. Add books to the library
 
 11. Remove books from the library
-
+### Additional System Features
 12. View borrowed books
 
 13. Add member
@@ -50,7 +52,7 @@ This structured approach ensures that the system is reliable, easy to maintain, 
 15. Edit user name
 
 16. Delete user
-
+### Role Permissions
 ### All users
 
 * View book
@@ -91,6 +93,7 @@ This structured approach ensures that the system is reliable, easy to maintain, 
 
 * Delete user
 
+These requirements ensured that each user role has clearly defined responsibilities and permissions.
 ### Low-level descriptions
 ### 1. View Book
 
