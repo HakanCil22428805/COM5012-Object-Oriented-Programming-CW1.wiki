@@ -1,3 +1,6 @@
+Test cases were used to verify that the system behaves correctly under both valid and invalid conditions.
+
+A total of 35 test cases were created to ensure comprehensive testing.
 | ID | TEST NAME | DESCRIPTION | INPUT | EXPECTED OUTPUT |
 | --- | --- | --- | --- | --- |
 | 1 | View books when library has books | User selects view books | Menu option: View Books | List of books showing Title, Author, Status |
