@@ -17,6 +17,19 @@ The final system supports 3 user roles:
 * Admin - Can manage system users including member and librarians.
 
 This structured approach ensures that the system is reliable, easy to maintain, and expandable for future improvements.
+### Development Process
+The system was developed using a structured software development approach:
+1. Requirements analysis
+* Identified system functionality and user roles.
+2. System Design
+* Created pseudocode and class diagrams.
+3. Implementation
+* Developed the system in C++ using object-oriented principles.
+4. Testing
+* Verified functionality using structured test cases.
+5. Documentation
+* Produced system documentation explaining the design and implementation.
+This process ensured that the system was built in a logical, maintainable, and scalable way.
 ## Requirements Specification
 ### Functional Requirements
 Functional requirements describe what the system must do. These were identified during the planning stage and guided the implementation of the system.
